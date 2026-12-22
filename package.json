@@ -1,0 +1,26 @@
+{
+  "name": "opencode-gh-wrap",
+  "version": "0.1.0",
+  "description": "Run GitHub CLI (gh) commands as an OpenCode tool, with the token kept out of the shell environment.",
+  "type": "module",
+  "main": "index.ts",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "files": [
+    "index.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "github",
+    "gh",
+    "cli"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@opencode/plugin": "*"
+  }
+}
