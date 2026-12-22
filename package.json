@@ -20,7 +20,7 @@
     "cli"
   ],
   "license": "MIT",
-  "peerDependencies": {
-    "@opencode/plugin": "*"
+  "dependencies": {
+    "@opencode/plugin": "latest"
   }
 }

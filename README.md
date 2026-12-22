@@ -14,11 +14,13 @@ never sees it.
 
 ## Install
 
+Add to `opencode.jsonc`:
+
 ```jsonc
 {
   "plugins": [
     {
-      "package": "./plugins/gh-wrap",
+      "package": "github:archqua/opencode-gh-wrap",
       "options": {
         "tokenCommand": ["cat", "/home/me/.config/opencode/github.token"],
         "deny": [
@@ -35,11 +37,8 @@ never sees it.
 }
 ```
 
-Or from a published package:
-
-```jsonc
-{ "plugins": [{ "package": "opencode-gh-wrap", "options": { "tokenCommand": ["cat", "/path/to/token"] } }] }
-```
+Also loadable from npm (`opencode-gh-wrap`) once published, or from a local
+directory (`"./plugins/gh-wrap"`).
 
 ## Options
 
