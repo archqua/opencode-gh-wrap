@@ -19,7 +19,7 @@
     "gh",
     "cli"
   ],
-  "license": "MIT",
+  "license": "BSD-3-Clause",
   "dependencies": {
     "@opencode/plugin": "latest"
   }

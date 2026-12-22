@@ -37,8 +37,7 @@ Add to `opencode.jsonc`:
 }
 ```
 
-Also loadable from npm (`opencode-gh-wrap`) once published, or from a local
-directory (`"./plugins/gh-wrap"`).
+Also loadable from a local directory (`"./plugins/gh-wrap"`).
 
 ## Options
 
@@ -72,4 +71,4 @@ opencode reload
 
 ## License
 
-MIT
+BSD-3-Clause
